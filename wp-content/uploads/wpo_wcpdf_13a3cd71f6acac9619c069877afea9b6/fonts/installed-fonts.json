@@ -1,0 +1,26 @@
+{
+    "open sans": {
+        "normal": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/OpenSans-Normal",
+        "bold": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/OpenSans-Bold",
+        "italic": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/OpenSans-Italic",
+        "bold_italic": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/OpenSans-BoldItalic"
+    },
+    "segoe": {
+        "normal": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/Segoe-Normal",
+        "bold": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/Segoe-Bold",
+        "italic": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/Segoe-Italic",
+        "bold_italic": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/Segoe-BoldItalic"
+    },
+    "roboto slab": {
+        "normal": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/RobotoSlab-Normal",
+        "bold": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/RobotoSlab-Bold",
+        "italic": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/RobotoSlab-Italic",
+        "bold_italic": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/RobotoSlab-BoldItalic"
+    },
+    "currencies": {
+        "normal": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/currencies",
+        "bold": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/currencies",
+        "italic": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/currencies",
+        "bold_italic": "\/home\/u907339703\/domains\/baytalmihbash.com\/public_html\/wp-content\/uploads\/wpo_wcpdf_13a3cd71f6acac9619c069877afea9b6\/fonts\/currencies"
+    }
+}
